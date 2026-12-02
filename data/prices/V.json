@@ -1,19 +1,10 @@
 {
   "ticker": "V",
-  "fetchedAt": "2026-12-01T10:27:25.255Z",
-  "lastBarDate": "2026-11-30",
+  "fetchedAt": "2026-12-02T17:17:02.177Z",
+  "lastBarDate": "2026-12-01",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
-    {
-      "date": "2021-12-01",
-      "open": 196.03,
-      "high": 196.81,
-      "low": 190.1,
-      "close": 190.16,
-      "adjClose": 183.07,
-      "volume": 13204900
-    },
     {
       "date": "2021-12-02",
       "open": 192,
@@ -3602,7 +3593,7 @@
       "high": 239.6,
       "low": 236.69,
       "close": 238.88,
-      "adjClose": 232.63,
+      "adjClose": 232.62,
       "volume": 6441800
     },
     {
@@ -5276,7 +5267,7 @@
       "high": 279.33,
       "low": 276.98,
       "close": 278.44,
-      "adjClose": 272.74,
+      "adjClose": 272.75,
       "volume": 6912300
     },
     {
@@ -11290,6 +11281,15 @@
       "close": 428.75,
       "adjClose": 428.75,
       "volume": 13703000
+    },
+    {
+      "date": "2026-12-01",
+      "open": 429.24,
+      "high": 429.61,
+      "low": 424.33,
+      "close": 424.97,
+      "adjClose": 424.97,
+      "volume": 6408600
     }
   ]
 }
