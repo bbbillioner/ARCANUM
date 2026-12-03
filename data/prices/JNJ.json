@@ -1,28 +1,10 @@
 {
   "ticker": "JNJ",
-  "fetchedAt": "2026-12-02T17:17:02.679Z",
-  "lastBarDate": "2026-12-01",
+  "fetchedAt": "2026-12-03T21:22:26.699Z",
+  "lastBarDate": "2026-12-03",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
-    {
-      "date": "2021-12-02",
-      "open": 157.26,
-      "high": 159.29,
-      "low": 156.75,
-      "close": 157.09,
-      "adjClose": 136.83,
-      "volume": 11334700
-    },
-    {
-      "date": "2021-12-03",
-      "open": 157.91,
-      "high": 159.67,
-      "low": 157.59,
-      "close": 159.38,
-      "adjClose": 138.82,
-      "volume": 8750500
-    },
     {
       "date": "2021-12-06",
       "open": 160.19,
@@ -74,7 +56,7 @@
       "high": 169.2,
       "low": 163.8,
       "close": 168.45,
-      "adjClose": 146.72,
+      "adjClose": 146.73,
       "volume": 11142300
     },
     {
@@ -11290,6 +11272,24 @@
       "close": 265.81,
       "adjClose": 265.81,
       "volume": 10293800
+    },
+    {
+      "date": "2026-12-02",
+      "open": 267.2,
+      "high": 271.07,
+      "low": 266.8,
+      "close": 267.53,
+      "adjClose": 267.53,
+      "volume": 7926100
+    },
+    {
+      "date": "2026-12-03",
+      "open": 266.74,
+      "high": 267.44,
+      "low": 262.61,
+      "close": 264.38,
+      "adjClose": 264.38,
+      "volume": 5730197
     }
   ]
 }

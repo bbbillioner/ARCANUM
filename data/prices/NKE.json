@@ -1,28 +1,10 @@
 {
   "ticker": "NKE",
-  "fetchedAt": "2026-12-02T17:17:04.358Z",
-  "lastBarDate": "2026-12-01",
+  "fetchedAt": "2026-12-03T21:22:28.593Z",
+  "lastBarDate": "2026-12-03",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
-    {
-      "date": "2021-12-02",
-      "open": 167.28,
-      "high": 170.55,
-      "low": 167,
-      "close": 170,
-      "adjClose": 153.36,
-      "volume": 4398900
-    },
-    {
-      "date": "2021-12-03",
-      "open": 170.62,
-      "high": 172.07,
-      "low": 166.76,
-      "close": 170.24,
-      "adjClose": 153.85,
-      "volume": 4878500
-    },
     {
       "date": "2021-12-06",
       "open": 170.83,
@@ -4763,7 +4745,7 @@
       "high": 103.83,
       "low": 102.37,
       "close": 103.77,
-      "adjClose": 96.01,
+      "adjClose": 96.02,
       "volume": 6784700
     },
     {
@@ -4943,7 +4925,7 @@
       "high": 104.96,
       "low": 103.05,
       "close": 103.77,
-      "adjClose": 96.01,
+      "adjClose": 96.02,
       "volume": 6330400
     },
     {
@@ -11289,7 +11271,25 @@
       "low": 35.18,
       "close": 35.36,
       "adjClose": 35.36,
-      "volume": 18572500
+      "volume": 18588300
+    },
+    {
+      "date": "2026-12-02",
+      "open": 35.48,
+      "high": 36.09,
+      "low": 35.24,
+      "close": 35.46,
+      "adjClose": 35.46,
+      "volume": 15751600
+    },
+    {
+      "date": "2026-12-03",
+      "open": 34.75,
+      "high": 36.18,
+      "low": 34.59,
+      "close": 36.07,
+      "adjClose": 36.07,
+      "volume": 20260562
     }
   ]
 }
