@@ -1,6 +1,6 @@
 {
   "ticker": "LLY",
-  "fetchedAt": "2026-12-03T21:22:27.424Z",
+  "fetchedAt": "2026-12-04T10:57:11.295Z",
   "lastBarDate": "2026-12-03",
   "currency": "USD",
   "exchange": "NYQ",
@@ -632,7 +632,7 @@
       "high": 278.61,
       "low": 273.01,
       "close": 276.44,
-      "adjClose": 265.81,
+      "adjClose": 265.82,
       "volume": 3148600
     },
     {
@@ -3926,7 +3926,7 @@
       "high": 557.75,
       "low": 547.04,
       "close": 547.99,
-      "adjClose": 536.16,
+      "adjClose": 536.17,
       "volume": 2191100
     },
     {
@@ -3953,7 +3953,7 @@
       "high": 561.93,
       "low": 556.71,
       "close": 558.19,
-      "adjClose": 546.15,
+      "adjClose": 546.14,
       "volume": 2257200
     },
     {
@@ -5591,7 +5591,7 @@
       "high": 810.12,
       "low": 804.15,
       "close": 807.43,
-      "adjClose": 794.21,
+      "adjClose": 794.2,
       "volume": 1778100
     },
     {
@@ -7013,7 +7013,7 @@
       "high": 805.34,
       "low": 783.61,
       "close": 797.48,
-      "adjClose": 786.82,
+      "adjClose": 786.81,
       "volume": 3683800
     },
     {
@@ -8939,7 +8939,7 @@
       "high": 1040.72,
       "low": 1014.01,
       "close": 1030.05,
-      "adjClose": 1023.86,
+      "adjClose": 1023.85,
       "volume": 3430500
     },
     {
@@ -9398,7 +9398,7 @@
       "high": 1048.8,
       "low": 993.58,
       "close": 1003.46,
-      "adjClose": 997.43,
+      "adjClose": 997.42,
       "volume": 5483900
     },
     {
@@ -11289,7 +11289,7 @@
       "low": 1374.18,
       "close": 1390.95,
       "adjClose": 1390.95,
-      "volume": 2378415
+      "volume": 2649500
     }
   ]
 }

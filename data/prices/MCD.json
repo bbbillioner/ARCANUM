@@ -1,6 +1,6 @@
 {
   "ticker": "MCD",
-  "fetchedAt": "2026-12-03T21:22:24.837Z",
+  "fetchedAt": "2026-12-04T10:57:08.552Z",
   "lastBarDate": "2026-12-03",
   "currency": "USD",
   "exchange": "NYQ",
@@ -173,7 +173,7 @@
       "high": 269.12,
       "low": 267.21,
       "close": 268.07,
-      "adjClose": 238.26,
+      "adjClose": 238.25,
       "volume": 1519200
     },
     {
@@ -2045,7 +2045,7 @@
       "high": 274.81,
       "low": 265.99,
       "close": 274.52,
-      "adjClose": 248.06,
+      "adjClose": 248.05,
       "volume": 4647600
     },
     {
@@ -2189,7 +2189,7 @@
       "high": 274.98,
       "low": 273.1,
       "close": 274.52,
-      "adjClose": 248.06,
+      "adjClose": 248.05,
       "volume": 2974200
     },
     {
@@ -2567,7 +2567,7 @@
       "high": 270.16,
       "low": 261.22,
       "close": 269.56,
-      "adjClose": 244.94,
+      "adjClose": 244.95,
       "volume": 2517100
     },
     {
@@ -7733,7 +7733,7 @@
       "high": 319.66,
       "low": 313.18,
       "close": 313.49,
-      "adjClose": 300.1,
+      "adjClose": 300.09,
       "volume": 2131500
     },
     {
@@ -8696,7 +8696,7 @@
       "high": 297.95,
       "low": 292.89,
       "close": 297.01,
-      "adjClose": 287.56,
+      "adjClose": 287.55,
       "volume": 4016200
     },
     {
@@ -8813,7 +8813,7 @@
       "high": 304.78,
       "low": 301.22,
       "close": 302.35,
-      "adjClose": 292.73,
+      "adjClose": 292.72,
       "volume": 2502300
     },
     {
@@ -11289,7 +11289,7 @@
       "low": 275.31,
       "close": 281,
       "adjClose": 281,
-      "volume": 4040873
+      "volume": 4972200
     }
   ]
 }

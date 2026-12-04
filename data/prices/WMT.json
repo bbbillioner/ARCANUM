@@ -1,6 +1,6 @@
 {
   "ticker": "WMT",
-  "fetchedAt": "2026-12-03T21:22:24.188Z",
+  "fetchedAt": "2026-12-04T10:57:07.778Z",
   "lastBarDate": "2026-12-03",
   "currency": "USD",
   "exchange": "NMS",
@@ -11284,12 +11284,12 @@
     },
     {
       "date": "2026-12-03",
-      "open": 125.21,
+      "open": 125.2,
       "high": 126.63,
       "low": 125.05,
       "close": 126.04,
       "adjClose": 126.04,
-      "volume": 14546855
+      "volume": 14902300
     }
   ]
 }
