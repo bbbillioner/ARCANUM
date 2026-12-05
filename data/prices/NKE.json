@@ -1,7 +1,7 @@
 {
   "ticker": "NKE",
-  "fetchedAt": "2026-12-04T10:57:12.571Z",
-  "lastBarDate": "2026-12-03",
+  "fetchedAt": "2026-12-05T03:24:11.281Z",
+  "lastBarDate": "2026-12-04",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
@@ -11289,7 +11289,16 @@
       "low": 34.59,
       "close": 36.07,
       "adjClose": 36.07,
-      "volume": 22478500
+      "volume": 22496100
+    },
+    {
+      "date": "2026-12-04",
+      "open": 35.88,
+      "high": 36.32,
+      "low": 34.74,
+      "close": 34.74,
+      "adjClose": 34.74,
+      "volume": 17840200
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "VEA",
-  "fetchedAt": "2026-12-04T10:57:05.348Z",
-  "lastBarDate": "2026-12-03",
+  "fetchedAt": "2026-12-05T03:24:05.219Z",
+  "lastBarDate": "2026-12-04",
   "currency": "USD",
   "exchange": "PCX",
   "bars": [
@@ -3971,7 +3971,7 @@
       "high": 45.19,
       "low": 44.94,
       "close": 45.05,
-      "adjClose": 40.93,
+      "adjClose": 40.92,
       "volume": 10296300
     },
     {
@@ -11290,6 +11290,15 @@
       "close": 68.45,
       "adjClose": 68.45,
       "volume": 9949100
+    },
+    {
+      "date": "2026-12-04",
+      "open": 68.24,
+      "high": 68.4,
+      "low": 67.81,
+      "close": 67.93,
+      "adjClose": 67.93,
+      "volume": 11976500
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "AAPL",
-  "fetchedAt": "2026-12-04T10:57:06.242Z",
-  "lastBarDate": "2026-12-03",
+  "fetchedAt": "2026-12-05T03:24:06.066Z",
+  "lastBarDate": "2026-12-04",
   "currency": "USD",
   "exchange": "NMS",
   "bars": [
@@ -1721,7 +1721,7 @@
       "high": 156.36,
       "low": 152.68,
       "close": 154.46,
-      "adjClose": 151.38,
+      "adjClose": 151.39,
       "volume": 84923800
     },
     {
@@ -9128,7 +9128,7 @@
       "high": 273.63,
       "low": 266.95,
       "close": 272.19,
-      "adjClose": 271.25,
+      "adjClose": 271.24,
       "volume": 51630700
     },
     {
@@ -11289,7 +11289,16 @@
       "low": 343.72,
       "close": 346.85,
       "adjClose": 346.85,
-      "volume": 33510000
+      "volume": 33543900
+    },
+    {
+      "date": "2026-12-04",
+      "open": 349.76,
+      "high": 350.92,
+      "low": 344.27,
+      "close": 345.87,
+      "adjClose": 345.87,
+      "volume": 34364000
     }
   ]
 }
