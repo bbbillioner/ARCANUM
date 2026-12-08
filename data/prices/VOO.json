@@ -1,28 +1,10 @@
 {
   "ticker": "VOO",
-  "fetchedAt": "2026-12-05T03:24:03.307Z",
-  "lastBarDate": "2026-12-04",
+  "fetchedAt": "2026-12-08T07:26:54.996Z",
+  "lastBarDate": "2026-12-07",
   "currency": "USD",
   "exchange": "PCX",
   "bars": [
-    {
-      "date": "2021-12-06",
-      "open": 419.41,
-      "high": 423.66,
-      "low": 417,
-      "close": 421.82,
-      "adjClose": 393.24,
-      "volume": 7289500
-    },
-    {
-      "date": "2021-12-07",
-      "open": 426.98,
-      "high": 431.1,
-      "low": 426.94,
-      "close": 430.49,
-      "adjClose": 401.33,
-      "volume": 4731900
-    },
     {
       "date": "2021-12-08",
       "open": 430.95,
@@ -3566,7 +3548,7 @@
       "high": 407.84,
       "low": 406.01,
       "close": 407.15,
-      "adjClose": 390.46,
+      "adjClose": 390.47,
       "volume": 4230100
     },
     {
@@ -4124,7 +4106,7 @@
       "high": 393.76,
       "low": 389.97,
       "close": 392.67,
-      "adjClose": 378.02,
+      "adjClose": 378.01,
       "volume": 5886200
     },
     {
@@ -11298,7 +11280,16 @@
       "low": 667.06,
       "close": 669.37,
       "adjClose": 669.37,
-      "volume": 6966800
+      "volume": 7005100
+    },
+    {
+      "date": "2026-12-07",
+      "open": 666.25,
+      "high": 667.02,
+      "low": 660.86,
+      "close": 662.89,
+      "adjClose": 662.89,
+      "volume": 11284100
     }
   ]
 }

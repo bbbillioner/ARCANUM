@@ -1,28 +1,10 @@
 {
   "ticker": "XOM",
-  "fetchedAt": "2026-12-05T03:24:10.978Z",
-  "lastBarDate": "2026-12-04",
+  "fetchedAt": "2026-12-08T07:27:05.435Z",
+  "lastBarDate": "2026-12-07",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
-    {
-      "date": "2021-12-06",
-      "open": 61.72,
-      "high": 62.16,
-      "low": 61.42,
-      "close": 61.58,
-      "adjClose": 52.05,
-      "volume": 19210500
-    },
-    {
-      "date": "2021-12-07",
-      "open": 62.34,
-      "high": 63.03,
-      "low": 62.1,
-      "close": 62.27,
-      "adjClose": 52.63,
-      "volume": 19800400
-    },
     {
       "date": "2021-12-08",
       "open": 62.61,
@@ -1874,7 +1856,7 @@
       "high": 92.36,
       "low": 89.72,
       "close": 91.92,
-      "adjClose": 80.13,
+      "adjClose": 80.12,
       "volume": 23881300
     },
     {
@@ -11299,6 +11281,15 @@
       "close": 162.3,
       "adjClose": 162.3,
       "volume": 11132900
+    },
+    {
+      "date": "2026-12-07",
+      "open": 163.19,
+      "high": 164.9,
+      "low": 161.97,
+      "close": 162.15,
+      "adjClose": 162.15,
+      "volume": 9700500
     }
   ]
 }

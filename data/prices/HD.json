@@ -1,28 +1,10 @@
 {
   "ticker": "HD",
-  "fetchedAt": "2026-12-05T03:24:07.667Z",
-  "lastBarDate": "2026-12-04",
+  "fetchedAt": "2026-12-08T07:27:00.832Z",
+  "lastBarDate": "2026-12-07",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
-    {
-      "date": "2021-12-06",
-      "open": 413.52,
-      "high": 420.61,
-      "low": 411.22,
-      "close": 415.7,
-      "adjClose": 365.33,
-      "volume": 4624500
-    },
-    {
-      "date": "2021-12-07",
-      "open": 417,
-      "high": 418.56,
-      "low": 413.02,
-      "close": 416.18,
-      "adjClose": 365.75,
-      "volume": 4204500
-    },
     {
       "date": "2021-12-08",
       "open": 416.18,
@@ -947,7 +929,7 @@
       "high": 311.36,
       "low": 293.71,
       "close": 299.11,
-      "adjClose": 264.46,
+      "adjClose": 264.45,
       "volume": 4959600
     },
     {
@@ -2000,7 +1982,7 @@
       "high": 275.71,
       "low": 268,
       "close": 275.53,
-      "adjClose": 246.75,
+      "adjClose": 246.74,
       "volume": 3429100
     },
     {
@@ -5033,7 +5015,7 @@
       "high": 375.8,
       "low": 370.61,
       "close": 375.56,
-      "adjClose": 347.78,
+      "adjClose": 347.77,
       "volume": 2802900
     },
     {
@@ -6176,7 +6158,7 @@
       "high": 375.41,
       "low": 370.2,
       "close": 372.69,
-      "adjClose": 349.59,
+      "adjClose": 349.6,
       "volume": 2218300
     },
     {
@@ -7490,7 +7472,7 @@
       "high": 368.74,
       "low": 352.65,
       "close": 366.49,
-      "adjClose": 349.89,
+      "adjClose": 349.9,
       "volume": 4498800
     },
     {
@@ -8624,7 +8606,7 @@
       "high": 407,
       "low": 403.48,
       "close": 405.19,
-      "adjClose": 391.45,
+      "adjClose": 391.46,
       "volume": 3211600
     },
     {
@@ -11299,6 +11281,15 @@
       "close": 356.79,
       "adjClose": 356.79,
       "volume": 3465900
+    },
+    {
+      "date": "2026-12-07",
+      "open": 359.96,
+      "high": 360,
+      "low": 351.34,
+      "close": 352.2,
+      "adjClose": 352.2,
+      "volume": 4676800
     }
   ]
 }
