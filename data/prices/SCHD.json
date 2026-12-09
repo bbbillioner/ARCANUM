@@ -1,19 +1,10 @@
 {
   "ticker": "SCHD",
-  "fetchedAt": "2026-12-08T07:26:58.055Z",
-  "lastBarDate": "2026-12-07",
+  "fetchedAt": "2026-12-09T06:29:30.338Z",
+  "lastBarDate": "2026-12-08",
   "currency": "USD",
   "exchange": "PCX",
   "bars": [
-    {
-      "date": "2021-12-08",
-      "open": 25.98,
-      "high": 26.01,
-      "low": 25.76,
-      "close": 25.88,
-      "adjClose": 21.82,
-      "volume": 5704500
-    },
     {
       "date": "2021-12-09",
       "open": 25.78,
@@ -11289,7 +11280,16 @@
       "low": 35.43,
       "close": 35.47,
       "adjClose": 35.47,
-      "volume": 27075400
+      "volume": 27119700
+    },
+    {
+      "date": "2026-12-08",
+      "open": 35.53,
+      "high": 35.66,
+      "low": 35.47,
+      "close": 35.57,
+      "adjClose": 35.57,
+      "volume": 23974000
     }
   ]
 }
