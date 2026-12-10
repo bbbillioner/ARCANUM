@@ -1,19 +1,10 @@
 {
   "ticker": "UNH",
-  "fetchedAt": "2026-12-09T06:29:36.183Z",
-  "lastBarDate": "2026-12-08",
+  "fetchedAt": "2026-12-10T10:12:37.767Z",
+  "lastBarDate": "2026-12-09",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
-    {
-      "date": "2021-12-09",
-      "open": 468.53,
-      "high": 474.48,
-      "low": 467.36,
-      "close": 473.32,
-      "adjClose": 431.05,
-      "volume": 2977400
-    },
     {
       "date": "2021-12-10",
       "open": 472,
@@ -74,7 +65,7 @@
       "high": 485.01,
       "low": 475.26,
       "close": 483.73,
-      "adjClose": 440.53,
+      "adjClose": 440.54,
       "volume": 3145600
     },
     {
@@ -362,7 +353,7 @@
       "high": 489.63,
       "low": 480.19,
       "close": 483.17,
-      "adjClose": 440.02,
+      "adjClose": 440.03,
       "volume": 3066400
     },
     {
@@ -407,7 +398,7 @@
       "high": 490.43,
       "low": 476.44,
       "close": 478.13,
-      "adjClose": 435.44,
+      "adjClose": 435.43,
       "volume": 2493800
     },
     {
@@ -1136,7 +1127,7 @@
       "high": 496.46,
       "low": 487.61,
       "close": 489.43,
-      "adjClose": 447.05,
+      "adjClose": 447.04,
       "volume": 3148800
     },
     {
@@ -2063,7 +2054,7 @@
       "high": 547.76,
       "low": 527.14,
       "close": 538.17,
-      "adjClose": 494.87,
+      "adjClose": 494.86,
       "volume": 3513100
     },
     {
@@ -3188,7 +3179,7 @@
       "high": 494.35,
       "low": 488.32,
       "close": 492.62,
-      "adjClose": 456,
+      "adjClose": 455.99,
       "volume": 1738500
     },
     {
@@ -7049,7 +7040,7 @@
       "high": 531.48,
       "low": 519.32,
       "close": 529.77,
-      "adjClose": 503.76,
+      "adjClose": 503.77,
       "volume": 4580800
     },
     {
@@ -7643,7 +7634,7 @@
       "high": 421.75,
       "low": 409.1,
       "close": 409.23,
-      "adjClose": 390.81,
+      "adjClose": 390.8,
       "volume": 9909100
     },
     {
@@ -11290,6 +11281,15 @@
       "close": 361.58,
       "adjClose": 361.58,
       "volume": 5812800
+    },
+    {
+      "date": "2026-12-09",
+      "open": 358.75,
+      "high": 363.56,
+      "low": 356,
+      "close": 359.68,
+      "adjClose": 359.68,
+      "volume": 6032500
     }
   ]
 }
