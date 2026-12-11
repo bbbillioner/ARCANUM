@@ -1,19 +1,10 @@
 {
   "ticker": "WMT",
-  "fetchedAt": "2026-12-10T10:12:35.205Z",
-  "lastBarDate": "2026-12-09",
+  "fetchedAt": "2026-12-11T11:25:24.899Z",
+  "lastBarDate": "2026-12-10",
   "currency": "USD",
   "exchange": "NMS",
   "bars": [
-    {
-      "date": "2021-12-10",
-      "open": 46.11,
-      "high": 47.1,
-      "low": 45.86,
-      "close": 47.01,
-      "adjClose": 44.34,
-      "volume": 38575500
-    },
     {
       "date": "2021-12-13",
       "open": 46.75,
@@ -11289,7 +11280,16 @@
       "low": 124.27,
       "close": 126.22,
       "adjClose": 126.22,
-      "volume": 14892000
+      "volume": 14903000
+    },
+    {
+      "date": "2026-12-10",
+      "open": 124.83,
+      "high": 125.69,
+      "low": 123.5,
+      "close": 124.62,
+      "adjClose": 124.62,
+      "volume": 19177800
     }
   ]
 }

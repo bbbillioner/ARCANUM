@@ -1,19 +1,10 @@
 {
   "ticker": "SPY",
-  "fetchedAt": "2026-12-10T10:12:32.726Z",
-  "lastBarDate": "2026-12-09",
+  "fetchedAt": "2026-12-11T11:25:22.025Z",
+  "lastBarDate": "2026-12-10",
   "currency": "USD",
   "exchange": "PCX",
   "bars": [
-    {
-      "date": "2021-12-10",
-      "open": 469.23,
-      "high": 470.9,
-      "low": 466.51,
-      "close": 470.74,
-      "adjClose": 440.28,
-      "volume": 77159800
-    },
     {
       "date": "2021-12-13",
       "open": 470.19,
@@ -4907,7 +4898,7 @@
       "high": 503.5,
       "low": 500.24,
       "close": 500.98,
-      "adjClose": 485.11,
+      "adjClose": 485.1,
       "volume": 56502300
     },
     {
@@ -7166,7 +7157,7 @@
       "high": 604.55,
       "low": 598.51,
       "close": 603.36,
-      "adjClose": 591.73,
+      "adjClose": 591.74,
       "volume": 45076100
     },
     {
@@ -8039,7 +8030,7 @@
       "high": 626.28,
       "low": 622.43,
       "close": 625.34,
-      "adjClose": 616.96,
+      "adjClose": 616.95,
       "volume": 51065800
     },
     {
@@ -8894,7 +8885,7 @@
       "high": 673.71,
       "low": 662.17,
       "close": 665.67,
-      "adjClose": 658.57,
+      "adjClose": 658.56,
       "volume": 90456100
     },
     {
@@ -11289,7 +11280,16 @@
       "low": 714.55,
       "close": 724.75,
       "adjClose": 724.75,
-      "volume": 46348000
+      "volume": 46578800
+    },
+    {
+      "date": "2026-12-10",
+      "open": 717.96,
+      "high": 725.58,
+      "low": 702.75,
+      "close": 703.5,
+      "adjClose": 703.5,
+      "volume": 69569000
     }
   ]
 }
