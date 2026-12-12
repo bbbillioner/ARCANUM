@@ -1,7 +1,7 @@
 {
   "ticker": "LLY",
-  "fetchedAt": "2026-12-11T11:25:27.945Z",
-  "lastBarDate": "2026-12-10",
+  "fetchedAt": "2026-12-12T11:43:56.055Z",
+  "lastBarDate": "2026-12-11",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
@@ -587,7 +587,7 @@
       "high": 278.61,
       "low": 273.01,
       "close": 276.44,
-      "adjClose": 265.81,
+      "adjClose": 265.82,
       "volume": 3148600
     },
     {
@@ -722,7 +722,7 @@
       "high": 306.56,
       "low": 294.77,
       "close": 305.84,
-      "adjClose": 294.09,
+      "adjClose": 294.08,
       "volume": 4672900
     },
     {
@@ -2810,7 +2810,7 @@
       "high": 326.53,
       "low": 314.34,
       "close": 315.02,
-      "adjClose": 306.76,
+      "adjClose": 306.77,
       "volume": 4597300
     },
     {
@@ -3935,7 +3935,7 @@
       "high": 587.55,
       "low": 571.22,
       "close": 586.46,
-      "adjClose": 573.8,
+      "adjClose": 573.81,
       "volume": 4308300
     },
     {
@@ -4232,7 +4232,7 @@
       "high": 599.7,
       "low": 585.87,
       "close": 586.46,
-      "adjClose": 573.8,
+      "adjClose": 573.81,
       "volume": 2283300
     },
     {
@@ -5546,7 +5546,7 @@
       "high": 810.12,
       "low": 804.15,
       "close": 807.43,
-      "adjClose": 794.2,
+      "adjClose": 794.21,
       "volume": 1778100
     },
     {
@@ -8894,7 +8894,7 @@
       "high": 1040.72,
       "low": 1014.01,
       "close": 1030.05,
-      "adjClose": 1023.85,
+      "adjClose": 1023.86,
       "volume": 3430500
     },
     {
@@ -9236,7 +9236,7 @@
       "high": 1084,
       "low": 1061.12,
       "close": 1073.29,
-      "adjClose": 1066.84,
+      "adjClose": 1066.83,
       "volume": 1912600
     },
     {
@@ -9353,7 +9353,7 @@
       "high": 1048.8,
       "low": 993.58,
       "close": 1003.46,
-      "adjClose": 997.42,
+      "adjClose": 997.43,
       "volume": 5483900
     },
     {
@@ -11290,6 +11290,15 @@
       "close": 1369.98,
       "adjClose": 1369.98,
       "volume": 2898500
+    },
+    {
+      "date": "2026-12-11",
+      "open": 1368,
+      "high": 1389.33,
+      "low": 1361,
+      "close": 1374.86,
+      "adjClose": 1374.86,
+      "volume": 2897300
     }
   ]
 }

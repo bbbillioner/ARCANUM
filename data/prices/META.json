@@ -1,7 +1,7 @@
 {
   "ticker": "META",
-  "fetchedAt": "2026-12-11T11:25:24.350Z",
-  "lastBarDate": "2026-12-10",
+  "fetchedAt": "2026-12-12T11:43:51.222Z",
+  "lastBarDate": "2026-12-11",
   "currency": "USD",
   "exchange": "NMS",
   "bars": [
@@ -4250,7 +4250,7 @@
       "high": 299.31,
       "low": 292.97,
       "close": 296.73,
-      "adjClose": 293.91,
+      "adjClose": 293.92,
       "volume": 29596300
     },
     {
@@ -5339,7 +5339,7 @@
       "high": 498.76,
       "low": 488.97,
       "close": 496.1,
-      "adjClose": 491.91,
+      "adjClose": 491.92,
       "volume": 15079200
     },
     {
@@ -11289,7 +11289,16 @@
       "low": 642.8,
       "close": 649.34,
       "adjClose": 649.34,
-      "volume": 14842900
+      "volume": 14893100
+    },
+    {
+      "date": "2026-12-11",
+      "open": 668.05,
+      "high": 688,
+      "low": 660.53,
+      "close": 687.34,
+      "adjClose": 687.34,
+      "volume": 22256400
     }
   ]
 }

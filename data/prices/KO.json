@@ -1,7 +1,7 @@
 {
   "ticker": "KO",
-  "fetchedAt": "2026-12-11T11:25:25.827Z",
-  "lastBarDate": "2026-12-10",
+  "fetchedAt": "2026-12-12T11:43:53.196Z",
+  "lastBarDate": "2026-12-11",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
@@ -5402,7 +5402,7 @@
       "high": 62.4,
       "low": 61.72,
       "close": 61.99,
-      "adjClose": 57.46,
+      "adjClose": 57.45,
       "volume": 10991300
     },
     {
@@ -11289,7 +11289,16 @@
       "low": 93.96,
       "close": 95.18,
       "adjClose": 95.18,
-      "volume": 18440100
+      "volume": 18450900
+    },
+    {
+      "date": "2026-12-11",
+      "open": 94.93,
+      "high": 95.65,
+      "low": 94.13,
+      "close": 94.18,
+      "adjClose": 94.18,
+      "volume": 15074500
     }
   ]
 }
