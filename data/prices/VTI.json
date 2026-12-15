@@ -1,28 +1,10 @@
 {
   "ticker": "VTI",
-  "fetchedAt": "2026-12-12T11:43:48.601Z",
-  "lastBarDate": "2026-12-11",
+  "fetchedAt": "2026-12-15T15:56:19.404Z",
+  "lastBarDate": "2026-12-14",
   "currency": "USD",
   "exchange": "PCX",
   "bars": [
-    {
-      "date": "2021-12-13",
-      "open": 239.5,
-      "high": 239.6,
-      "low": 237.14,
-      "close": 237.35,
-      "adjClose": 221.42,
-      "volume": 5839100
-    },
-    {
-      "date": "2021-12-14",
-      "open": 235.45,
-      "high": 236.86,
-      "low": 234.05,
-      "close": 235.57,
-      "adjClose": 219.76,
-      "volume": 3360400
-    },
     {
       "date": "2021-12-15",
       "open": 235.56,
@@ -245,7 +227,7 @@
       "high": 231.91,
       "low": 225.14,
       "close": 225.37,
-      "adjClose": 210.99,
+      "adjClose": 211,
       "volume": 5175100
     },
     {
@@ -9173,7 +9155,7 @@
       "high": 339.61,
       "low": 337.85,
       "close": 338.84,
-      "adjClose": 335.97,
+      "adjClose": 335.96,
       "volume": 5442200
     },
     {
@@ -11299,6 +11281,15 @@
       "close": 348.38,
       "adjClose": 348.38,
       "volume": 4868600
+    },
+    {
+      "date": "2026-12-14",
+      "open": 349.42,
+      "high": 351.45,
+      "low": 344.5,
+      "close": 344.55,
+      "adjClose": 344.55,
+      "volume": 4698000
     }
   ]
 }

@@ -1,28 +1,10 @@
 {
   "ticker": "COST",
-  "fetchedAt": "2026-12-12T11:43:47.787Z",
-  "lastBarDate": "2026-12-11",
+  "fetchedAt": "2026-12-15T15:56:18.869Z",
+  "lastBarDate": "2026-12-14",
   "currency": "USD",
   "exchange": "NMS",
   "bars": [
-    {
-      "date": "2021-12-13",
-      "open": 550.44,
-      "high": 559.75,
-      "low": 547.98,
-      "close": 557.22,
-      "adjClose": 513.7,
-      "volume": 3415200
-    },
-    {
-      "date": "2021-12-14",
-      "open": 556.46,
-      "high": 557.17,
-      "low": 537.57,
-      "close": 545.34,
-      "adjClose": 502.75,
-      "volume": 3494400
-    },
     {
       "date": "2021-12-15",
       "open": 546.21,
@@ -641,7 +623,7 @@
       "high": 558.26,
       "low": 549.22,
       "close": 558.11,
-      "adjClose": 515.3,
+      "adjClose": 515.31,
       "volume": 1614200
     },
     {
@@ -1946,7 +1928,7 @@
       "high": 472.08,
       "low": 462.91,
       "close": 464.62,
-      "adjClose": 430.42,
+      "adjClose": 430.43,
       "volume": 1709500
     },
     {
@@ -2801,7 +2783,7 @@
       "high": 490,
       "low": 478.62,
       "close": 479.52,
-      "adjClose": 445.8,
+      "adjClose": 445.81,
       "volume": 1629400
     },
     {
@@ -3935,7 +3917,7 @@
       "high": 552.38,
       "low": 548.1,
       "close": 551.19,
-      "adjClose": 514.47,
+      "adjClose": 514.48,
       "volume": 1075300
     },
     {
@@ -5222,7 +5204,7 @@
       "high": 717.13,
       "low": 704.22,
       "close": 704.88,
-      "adjClose": 675.11,
+      "adjClose": 675.12,
       "volume": 2252400
     },
     {
@@ -7058,7 +7040,7 @@
       "high": 965.71,
       "low": 954.07,
       "close": 958.67,
-      "adjClose": 922.2,
+      "adjClose": 922.19,
       "volume": 2166400
     },
     {
@@ -11299,6 +11281,15 @@
       "close": 1048.88,
       "adjClose": 1048.88,
       "volume": 2457900
+    },
+    {
+      "date": "2026-12-14",
+      "open": 1047.5,
+      "high": 1050,
+      "low": 1031,
+      "close": 1036.56,
+      "adjClose": 1036.56,
+      "volume": 2876300
     }
   ]
 }
