@@ -1,19 +1,10 @@
 {
   "ticker": "MSFT",
-  "fetchedAt": "2026-12-15T15:56:18.387Z",
+  "fetchedAt": "2026-12-16T09:43:18.611Z",
   "lastBarDate": "2026-12-14",
   "currency": "USD",
   "exchange": "NMS",
   "bars": [
-    {
-      "date": "2021-12-15",
-      "open": 328.61,
-      "high": 335.19,
-      "low": 324.5,
-      "close": 334.65,
-      "adjClose": 321.14,
-      "volume": 35381100
-    },
     {
       "date": "2021-12-16",
       "open": 335.71,
@@ -191,7 +182,7 @@
       "high": 320.88,
       "low": 304,
       "close": 304.8,
-      "adjClose": 292.49,
+      "adjClose": 292.5,
       "volume": 45366000
     },
     {
@@ -1298,7 +1289,7 @@
       "high": 253.55,
       "low": 248.11,
       "close": 252.72,
-      "adjClose": 243.58,
+      "adjClose": 243.59,
       "volume": 29497400
     },
     {
@@ -4475,7 +4466,7 @@
       "high": 374.18,
       "low": 368.03,
       "close": 368.8,
-      "adjClose": 360.4,
+      "adjClose": 360.39,
       "volume": 21182100
     },
     {
@@ -5033,7 +5024,7 @@
       "high": 409.78,
       "low": 402.24,
       "close": 409.14,
-      "adjClose": 400.56,
+      "adjClose": 400.55,
       "volume": 18718500
     },
     {
@@ -11289,7 +11280,7 @@
       "low": 427.95,
       "close": 428.19,
       "adjClose": 428.19,
-      "volume": 27078700
+      "volume": 27137700
     }
   ]
 }

@@ -1,19 +1,10 @@
 {
   "ticker": "UNH",
-  "fetchedAt": "2026-12-15T15:56:24.254Z",
+  "fetchedAt": "2026-12-16T09:43:26.902Z",
   "lastBarDate": "2026-12-14",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
-    {
-      "date": "2021-12-15",
-      "open": 480.6,
-      "high": 495.4,
-      "low": 480.14,
-      "close": 494.38,
-      "adjClose": 450.23,
-      "volume": 4188600
-    },
     {
       "date": "2021-12-16",
       "open": 494.01,
@@ -317,7 +308,7 @@
       "high": 500.18,
       "low": 483.57,
       "close": 488.77,
-      "adjClose": 445.13,
+      "adjClose": 445.12,
       "volume": 4370900
     },
     {
@@ -371,7 +362,7 @@
       "high": 490.43,
       "low": 476.44,
       "close": 478.13,
-      "adjClose": 435.43,
+      "adjClose": 435.44,
       "volume": 2493800
     },
     {
@@ -1010,7 +1001,7 @@
       "high": 502.31,
       "low": 491.26,
       "close": 498.09,
-      "adjClose": 454.96,
+      "adjClose": 454.95,
       "volume": 3161600
     },
     {
@@ -2351,7 +2342,7 @@
       "high": 538.15,
       "low": 527.73,
       "close": 528.45,
-      "adjClose": 487.42,
+      "adjClose": 487.43,
       "volume": 1694200
     },
     {
@@ -5474,7 +5465,7 @@
       "high": 528.16,
       "low": 519.51,
       "close": 521.27,
-      "adjClose": 489.97,
+      "adjClose": 489.96,
       "volume": 3655800
     },
     {

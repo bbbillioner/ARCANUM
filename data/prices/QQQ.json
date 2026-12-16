@@ -1,19 +1,10 @@
 {
   "ticker": "QQQ",
-  "fetchedAt": "2026-12-15T15:56:18.116Z",
+  "fetchedAt": "2026-12-16T09:43:18.217Z",
   "lastBarDate": "2026-12-14",
   "currency": "USD",
   "exchange": "NGM",
   "bars": [
-    {
-      "date": "2021-12-15",
-      "open": 387.94,
-      "high": 397.42,
-      "low": 383.88,
-      "close": 397.05,
-      "adjClose": 385.36,
-      "volume": 73858000
-    },
     {
       "date": "2021-12-16",
       "open": 398.04,
@@ -5330,7 +5321,7 @@
       "high": 429.73,
       "low": 424.2,
       "close": 426.51,
-      "adjClose": 420.97,
+      "adjClose": 420.98,
       "volume": 48440300
     },
     {
@@ -7733,7 +7724,7 @@
       "high": 522.53,
       "low": 514.24,
       "close": 522.01,
-      "adjClose": 518.38,
+      "adjClose": 518.39,
       "volume": 52536200
     },
     {
@@ -11289,7 +11280,7 @@
       "low": 631.74,
       "close": 631.8,
       "adjClose": 631.8,
-      "volume": 38231400
+      "volume": 38952900
     }
   ]
 }

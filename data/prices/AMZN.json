@@ -1,19 +1,10 @@
 {
   "ticker": "AMZN",
-  "fetchedAt": "2026-12-15T15:56:20.923Z",
+  "fetchedAt": "2026-12-16T09:43:22.230Z",
   "lastBarDate": "2026-12-14",
   "currency": "USD",
   "exchange": "NMS",
   "bars": [
-    {
-      "date": "2021-12-15",
-      "open": 168.6,
-      "high": 173.6,
-      "low": 165.2,
-      "close": 173.32,
-      "adjClose": 173.32,
-      "volume": 75794000
-    },
     {
       "date": "2021-12-16",
       "open": 173.37,
@@ -11289,7 +11280,7 @@
       "low": 250.69,
       "close": 253.28,
       "adjClose": 253.28,
-      "volume": 38298400
+      "volume": 38395900
     }
   ]
 }
