@@ -1,19 +1,10 @@
 {
   "ticker": "BRK-B",
-  "fetchedAt": "2026-12-16T09:43:27.618Z",
-  "lastBarDate": "2026-12-14",
+  "fetchedAt": "2026-12-17T02:05:05.380Z",
+  "lastBarDate": "2026-12-15",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
-    {
-      "date": "2021-12-16",
-      "open": 296.88,
-      "high": 301.58,
-      "low": 295.1,
-      "close": 300.17,
-      "adjClose": 300.17,
-      "volume": 6538100
-    },
     {
       "date": "2021-12-17",
       "open": 297.85,
@@ -11281,6 +11272,15 @@
       "close": 561.38,
       "adjClose": 561.38,
       "volume": 4078900
+    },
+    {
+      "date": "2026-12-15",
+      "open": 561.39,
+      "high": 562.02,
+      "low": 552.41,
+      "close": 554.25,
+      "adjClose": 554.25,
+      "volume": 6482000
     }
   ]
 }

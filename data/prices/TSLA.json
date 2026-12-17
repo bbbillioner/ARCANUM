@@ -1,19 +1,10 @@
 {
   "ticker": "TSLA",
-  "fetchedAt": "2026-12-16T09:43:22.879Z",
-  "lastBarDate": "2026-12-14",
+  "fetchedAt": "2026-12-17T02:05:01.091Z",
+  "lastBarDate": "2026-12-15",
   "currency": "USD",
   "exchange": "NMS",
   "bars": [
-    {
-      "date": "2021-12-16",
-      "open": 331.5,
-      "high": 331.66,
-      "low": 307.28,
-      "close": 308.97,
-      "adjClose": 308.97,
-      "volume": 82771500
-    },
     {
       "date": "2021-12-17",
       "open": 304.92,
@@ -11281,6 +11272,15 @@
       "close": 362.57,
       "adjClose": 362.57,
       "volume": 44125600
+    },
+    {
+      "date": "2026-12-15",
+      "open": 375.69,
+      "high": 379.02,
+      "low": 365.65,
+      "close": 366.18,
+      "adjClose": 366.18,
+      "volume": 31219600
     }
   ]
 }
