@@ -1,7 +1,7 @@
 {
   "ticker": "COST",
-  "fetchedAt": "2026-12-18T01:16:34.856Z",
-  "lastBarDate": "2026-12-16",
+  "fetchedAt": "2026-12-19T01:02:56.349Z",
+  "lastBarDate": "2026-12-17",
   "currency": "USD",
   "exchange": "NMS",
   "bars": [
@@ -164,7 +164,7 @@
       "high": 529.05,
       "low": 515.23,
       "close": 516.88,
-      "adjClose": 476.52,
+      "adjClose": 476.51,
       "volume": 2428100
     },
     {
@@ -596,7 +596,7 @@
       "high": 558.26,
       "low": 549.22,
       "close": 558.11,
-      "adjClose": 515.3,
+      "adjClose": 515.31,
       "volume": 1614200
     },
     {
@@ -2756,7 +2756,7 @@
       "high": 490,
       "low": 478.62,
       "close": 479.52,
-      "adjClose": 445.8,
+      "adjClose": 445.81,
       "volume": 1629400
     },
     {
@@ -5222,7 +5222,7 @@
       "high": 733.79,
       "low": 724.15,
       "close": 732.35,
-      "adjClose": 701.43,
+      "adjClose": 701.42,
       "volume": 2107800
     },
     {
@@ -5636,7 +5636,7 @@
       "high": 870.56,
       "low": 853.37,
       "close": 867.91,
-      "adjClose": 832.6,
+      "adjClose": 832.59,
       "volume": 1904900
     },
     {
@@ -9686,7 +9686,7 @@
       "high": 1020.69,
       "low": 1004.01,
       "close": 1018.55,
-      "adjClose": 986.25,
+      "adjClose": 986.26,
       "volume": 1448600
     },
     {
@@ -11281,6 +11281,15 @@
       "close": 1013.51,
       "adjClose": 1013.51,
       "volume": 2421900
+    },
+    {
+      "date": "2026-12-17",
+      "open": 1010.24,
+      "high": 1020.7,
+      "low": 1008.34,
+      "close": 1019.7,
+      "adjClose": 1019.7,
+      "volume": 2019000
     }
   ]
 }

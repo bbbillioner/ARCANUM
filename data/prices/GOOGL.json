@@ -1,7 +1,7 @@
 {
   "ticker": "GOOGL",
-  "fetchedAt": "2026-12-18T01:16:37.056Z",
-  "lastBarDate": "2026-12-16",
+  "fetchedAt": "2026-12-19T01:02:58.224Z",
+  "lastBarDate": "2026-12-17",
   "currency": "USD",
   "exchange": "NMS",
   "bars": [
@@ -11281,6 +11281,15 @@
       "close": 266,
       "adjClose": 266,
       "volume": 34436600
+    },
+    {
+      "date": "2026-12-17",
+      "open": 271.09,
+      "high": 280.85,
+      "low": 270.91,
+      "close": 279.92,
+      "adjClose": 279.92,
+      "volume": 36449200
     }
   ]
 }
