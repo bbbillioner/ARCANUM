@@ -1,28 +1,10 @@
 {
   "ticker": "BND",
-  "fetchedAt": "2026-12-19T01:02:57.693Z",
-  "lastBarDate": "2026-12-17",
+  "fetchedAt": "2026-12-22T03:05:05.182Z",
+  "lastBarDate": "2026-12-21",
   "currency": "USD",
   "exchange": "NGM",
   "bars": [
-    {
-      "date": "2021-12-20",
-      "open": 85.38,
-      "high": 85.43,
-      "low": 85.2,
-      "close": 85.23,
-      "adjClose": 71.77,
-      "volume": 7129100
-    },
-    {
-      "date": "2021-12-21",
-      "open": 85.19,
-      "high": 85.19,
-      "low": 84.95,
-      "close": 85.14,
-      "adjClose": 71.69,
-      "volume": 6237800
-    },
     {
       "date": "2021-12-22",
       "open": 85.22,
@@ -425,7 +407,7 @@
       "high": 81.33,
       "low": 81.14,
       "close": 81.32,
-      "adjClose": 68.8,
+      "adjClose": 68.81,
       "volume": 5923200
     },
     {
@@ -8858,7 +8840,7 @@
       "high": 74.37,
       "low": 74.2,
       "close": 74.23,
-      "adjClose": 71.03,
+      "adjClose": 71.04,
       "volume": 7527500
     },
     {
@@ -11290,6 +11272,24 @@
       "close": 70.79,
       "adjClose": 70.79,
       "volume": 12706600
+    },
+    {
+      "date": "2026-12-18",
+      "open": 70.81,
+      "high": 70.9,
+      "low": 70.8,
+      "close": 70.87,
+      "adjClose": 70.87,
+      "volume": 14027200
+    },
+    {
+      "date": "2026-12-21",
+      "open": 70.71,
+      "high": 70.77,
+      "low": 70.69,
+      "close": 70.72,
+      "adjClose": 70.72,
+      "volume": 14425200
     }
   ]
 }
