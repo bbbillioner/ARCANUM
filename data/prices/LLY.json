@@ -1,19 +1,10 @@
 {
   "ticker": "LLY",
-  "fetchedAt": "2026-12-22T03:05:10.754Z",
+  "fetchedAt": "2026-12-23T01:59:03.658Z",
   "lastBarDate": "2026-12-21",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
-    {
-      "date": "2021-12-22",
-      "open": 264.74,
-      "high": 266.56,
-      "low": 262.85,
-      "close": 266.5,
-      "adjClose": 255.19,
-      "volume": 2721000
-    },
     {
       "date": "2021-12-23",
       "open": 269.05,
@@ -524,7 +515,7 @@
       "high": 278.61,
       "low": 273.01,
       "close": 276.44,
-      "adjClose": 265.81,
+      "adjClose": 265.82,
       "volume": 3148600
     },
     {
@@ -686,7 +677,7 @@
       "high": 313.76,
       "low": 308.05,
       "close": 308.96,
-      "adjClose": 297.09,
+      "adjClose": 297.08,
       "volume": 2178100
     },
     {
@@ -1532,7 +1523,7 @@
       "high": 323.37,
       "low": 315.83,
       "close": 323.14,
-      "adjClose": 312.78,
+      "adjClose": 312.79,
       "volume": 1977900
     },
     {
@@ -2747,7 +2738,7 @@
       "high": 326.53,
       "low": 314.34,
       "close": 315.02,
-      "adjClose": 306.77,
+      "adjClose": 306.76,
       "volume": 4597300
     },
     {
@@ -3818,7 +3809,7 @@
       "high": 557.75,
       "low": 547.04,
       "close": 547.99,
-      "adjClose": 536.16,
+      "adjClose": 536.17,
       "volume": 2191100
     },
     {
@@ -3845,7 +3836,7 @@
       "high": 561.93,
       "low": 556.71,
       "close": 558.19,
-      "adjClose": 546.15,
+      "adjClose": 546.14,
       "volume": 2257200
     },
     {
@@ -6581,7 +6572,7 @@
       "high": 734,
       "low": 711.4,
       "close": 727.2,
-      "adjClose": 717.47,
+      "adjClose": 717.48,
       "volume": 9148100
     },
     {
@@ -6905,7 +6896,7 @@
       "high": 805.34,
       "low": 783.61,
       "close": 797.48,
-      "adjClose": 786.82,
+      "adjClose": 786.81,
       "volume": 3683800
     },
     {
@@ -9173,7 +9164,7 @@
       "high": 1084,
       "low": 1061.12,
       "close": 1073.29,
-      "adjClose": 1066.83,
+      "adjClose": 1066.84,
       "volume": 1912600
     },
     {

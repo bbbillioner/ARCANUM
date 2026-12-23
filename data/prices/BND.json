@@ -1,19 +1,10 @@
 {
   "ticker": "BND",
-  "fetchedAt": "2026-12-22T03:05:05.182Z",
+  "fetchedAt": "2026-12-23T01:58:58.715Z",
   "lastBarDate": "2026-12-21",
   "currency": "USD",
   "exchange": "NGM",
   "bars": [
-    {
-      "date": "2021-12-22",
-      "open": 85.22,
-      "high": 85.23,
-      "low": 85.09,
-      "close": 85.23,
-      "adjClose": 71.77,
-      "volume": 5110000
-    },
     {
       "date": "2021-12-23",
       "open": 84.93,
@@ -407,7 +398,7 @@
       "high": 81.33,
       "low": 81.14,
       "close": 81.32,
-      "adjClose": 68.81,
+      "adjClose": 68.8,
       "volume": 5923200
     },
     {
@@ -8840,7 +8831,7 @@
       "high": 74.37,
       "low": 74.2,
       "close": 74.23,
-      "adjClose": 71.04,
+      "adjClose": 71.03,
       "volume": 7527500
     },
     {

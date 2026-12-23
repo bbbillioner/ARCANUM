@@ -1,19 +1,10 @@
 {
   "ticker": "SCHD",
-  "fetchedAt": "2026-12-22T03:05:04.847Z",
+  "fetchedAt": "2026-12-23T01:58:58.434Z",
   "lastBarDate": "2026-12-21",
   "currency": "USD",
   "exchange": "PCX",
   "bars": [
-    {
-      "date": "2021-12-22",
-      "open": 26.23,
-      "high": 26.39,
-      "low": 26.13,
-      "close": 26.38,
-      "adjClose": 22.07,
-      "volume": 4855800
-    },
     {
       "date": "2021-12-23",
       "open": 26.46,
@@ -11289,7 +11280,7 @@
       "low": 34.01,
       "close": 34.19,
       "adjClose": 34.19,
-      "volume": 31950500
+      "volume": 31996500
     }
   ]
 }

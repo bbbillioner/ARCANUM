@@ -1,19 +1,10 @@
 {
   "ticker": "XOM",
-  "fetchedAt": "2026-12-22T03:05:11.832Z",
+  "fetchedAt": "2026-12-23T01:59:04.526Z",
   "lastBarDate": "2026-12-21",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
-    {
-      "date": "2021-12-22",
-      "open": 60.34,
-      "high": 61.37,
-      "low": 59.97,
-      "close": 60.99,
-      "adjClose": 51.55,
-      "volume": 14058300
-    },
     {
       "date": "2021-12-23",
       "open": 61.17,
