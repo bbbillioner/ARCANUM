@@ -1,7 +1,7 @@
 {
   "ticker": "HD",
-  "fetchedAt": "2026-12-24T02:16:58.089Z",
-  "lastBarDate": "2026-12-22",
+  "fetchedAt": "2026-12-25T02:12:45.968Z",
+  "lastBarDate": "2026-12-23",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
@@ -821,7 +821,7 @@
       "high": 311.36,
       "low": 293.71,
       "close": 299.11,
-      "adjClose": 264.46,
+      "adjClose": 264.45,
       "volume": 4959600
     },
     {
@@ -2144,7 +2144,7 @@
       "high": 325.52,
       "low": 319.54,
       "close": 320.08,
-      "adjClose": 288.37,
+      "adjClose": 288.38,
       "volume": 5057300
     },
     {
@@ -8354,7 +8354,7 @@
       "high": 420.58,
       "low": 415.75,
       "close": 419.94,
-      "adjClose": 405.7,
+      "adjClose": 405.71,
       "volume": 3742600
     },
     {
@@ -8498,7 +8498,7 @@
       "high": 407,
       "low": 403.48,
       "close": 405.19,
-      "adjClose": 391.45,
+      "adjClose": 391.46,
       "volume": 3211600
     },
     {
@@ -11281,6 +11281,15 @@
       "close": 330.44,
       "adjClose": 330.44,
       "volume": 2740400
+    },
+    {
+      "date": "2026-12-23",
+      "open": 332.17,
+      "high": 332.54,
+      "low": 329.77,
+      "close": 331.41,
+      "adjClose": 331.41,
+      "volume": 2340200
     }
   ]
 }

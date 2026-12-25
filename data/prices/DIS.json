@@ -1,7 +1,7 @@
 {
   "ticker": "DIS",
-  "fetchedAt": "2026-12-24T02:16:59.051Z",
-  "lastBarDate": "2026-12-22",
+  "fetchedAt": "2026-12-25T02:12:47.007Z",
+  "lastBarDate": "2026-12-23",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
@@ -11281,6 +11281,15 @@
       "close": 132.15,
       "adjClose": 132.15,
       "volume": 8445500
+    },
+    {
+      "date": "2026-12-23",
+      "open": 133.48,
+      "high": 135.44,
+      "low": 133,
+      "close": 134.94,
+      "adjClose": 134.94,
+      "volume": 11005800
     }
   ]
 }
