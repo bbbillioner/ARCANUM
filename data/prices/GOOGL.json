@@ -1,28 +1,10 @@
 {
   "ticker": "GOOGL",
-  "fetchedAt": "2026-12-26T02:04:14.558Z",
-  "lastBarDate": "2026-12-24",
+  "fetchedAt": "2026-12-29T04:08:36.021Z",
+  "lastBarDate": "2026-12-28",
   "currency": "USD",
   "exchange": "NMS",
   "bars": [
-    {
-      "date": "2021-12-27",
-      "open": 147.26,
-      "high": 148.34,
-      "low": 147.17,
-      "close": 147.91,
-      "adjClose": 146.4,
-      "volume": 15976000
-    },
-    {
-      "date": "2021-12-28",
-      "open": 148.24,
-      "high": 148.3,
-      "low": 146.05,
-      "close": 146.69,
-      "adjClose": 145.19,
-      "volume": 18200000
-    },
     {
       "date": "2021-12-29",
       "open": 146.64,
@@ -11299,6 +11281,15 @@
       "close": 292.91,
       "adjClose": 292.91,
       "volume": 13247100
+    },
+    {
+      "date": "2026-12-28",
+      "open": 289.3,
+      "high": 291.13,
+      "low": 287.11,
+      "close": 290.16,
+      "adjClose": 290.16,
+      "volume": 17022400
     }
   ]
 }
