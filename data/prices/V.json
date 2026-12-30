@@ -1,19 +1,10 @@
 {
   "ticker": "V",
-  "fetchedAt": "2026-12-29T04:08:39.105Z",
+  "fetchedAt": "2026-12-30T02:29:46.657Z",
   "lastBarDate": "2026-12-28",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
-    {
-      "date": "2021-12-29",
-      "open": 217.76,
-      "high": 218.94,
-      "low": 217.33,
-      "close": 218.17,
-      "adjClose": 210.04,
-      "volume": 3223100
-    },
     {
       "date": "2021-12-30",
       "open": 217.97,
@@ -5105,7 +5096,7 @@
       "high": 279.33,
       "low": 276.98,
       "close": 278.44,
-      "adjClose": 272.75,
+      "adjClose": 272.74,
       "volume": 6912300
     },
     {
