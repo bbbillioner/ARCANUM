@@ -1,19 +1,10 @@
 {
   "ticker": "JPM",
-  "fetchedAt": "2026-12-31T02:15:44.009Z",
-  "lastBarDate": "2026-12-29",
+  "fetchedAt": "2027-01-01T02:30:24.338Z",
+  "lastBarDate": "2026-12-30",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
-    {
-      "date": "2021-12-31",
-      "open": 158.45,
-      "high": 159.29,
-      "low": 157.96,
-      "close": 158.35,
-      "adjClose": 139.87,
-      "volume": 5805900
-    },
     {
       "date": "2022-01-03",
       "open": 159.86,
@@ -11281,6 +11272,15 @@
       "close": 311.19,
       "adjClose": 311.19,
       "volume": 5222400
+    },
+    {
+      "date": "2026-12-30",
+      "open": 311.21,
+      "high": 311.5,
+      "low": 307.69,
+      "close": 308.22,
+      "adjClose": 308.22,
+      "volume": 6545600
     }
   ]
 }

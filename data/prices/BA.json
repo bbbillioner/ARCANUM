@@ -1,19 +1,10 @@
 {
   "ticker": "BA",
-  "fetchedAt": "2026-12-31T02:15:45.642Z",
-  "lastBarDate": "2026-12-29",
+  "fetchedAt": "2027-01-01T02:30:25.929Z",
+  "lastBarDate": "2026-12-30",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
-    {
-      "date": "2021-12-31",
-      "open": 202.2,
-      "high": 203.69,
-      "low": 200.03,
-      "close": 201.32,
-      "adjClose": 201.32,
-      "volume": 8053000
-    },
     {
       "date": "2022-01-03",
       "open": 204,
@@ -11281,6 +11272,15 @@
       "close": 160.87,
       "adjClose": 160.87,
       "volume": 5144200
+    },
+    {
+      "date": "2026-12-30",
+      "open": 160.71,
+      "high": 161.65,
+      "low": 159.61,
+      "close": 160.59,
+      "adjClose": 160.59,
+      "volume": 6279400
     }
   ]
 }
