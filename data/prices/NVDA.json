@@ -1,7 +1,7 @@
 {
   "ticker": "NVDA",
-  "fetchedAt": "2027-01-01T02:30:20.618Z",
-  "lastBarDate": "2026-12-30",
+  "fetchedAt": "2027-01-02T02:27:57.615Z",
+  "lastBarDate": "2026-12-31",
   "currency": "USD",
   "exchange": "NMS",
   "bars": [
@@ -7697,7 +7697,7 @@
       "high": 139.62,
       "low": 132.92,
       "close": 135.13,
-      "adjClose": 134.57,
+      "adjClose": 134.58,
       "volume": 333170900
     },
     {
@@ -11281,6 +11281,15 @@
       "close": 136.67,
       "adjClose": 136.67,
       "volume": 158010000
+    },
+    {
+      "date": "2026-12-31",
+      "open": 135.45,
+      "high": 136.64,
+      "low": 133.91,
+      "close": 134.85,
+      "adjClose": 134.85,
+      "volume": 140789800
     }
   ]
 }

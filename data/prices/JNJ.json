@@ -1,7 +1,7 @@
 {
   "ticker": "JNJ",
-  "fetchedAt": "2027-01-01T02:30:25.070Z",
-  "lastBarDate": "2026-12-30",
+  "fetchedAt": "2027-01-02T02:28:02.644Z",
+  "lastBarDate": "2026-12-31",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
@@ -11281,6 +11281,15 @@
       "close": 257.93,
       "adjClose": 257.93,
       "volume": 3736600
+    },
+    {
+      "date": "2026-12-31",
+      "open": 257.55,
+      "high": 258.05,
+      "low": 256.02,
+      "close": 257.09,
+      "adjClose": 257.09,
+      "volume": 4583700
     }
   ]
 }

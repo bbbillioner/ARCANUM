@@ -1,7 +1,7 @@
 {
   "ticker": "UNH",
-  "fetchedAt": "2027-01-01T02:30:25.283Z",
-  "lastBarDate": "2026-12-30",
+  "fetchedAt": "2027-01-02T02:28:02.878Z",
+  "lastBarDate": "2026-12-31",
   "currency": "USD",
   "exchange": "NYQ",
   "bars": [
@@ -263,7 +263,7 @@
       "high": 490.43,
       "low": 476.44,
       "close": 478.13,
-      "adjClose": 435.43,
+      "adjClose": 435.44,
       "volume": 2493800
     },
     {
@@ -902,7 +902,7 @@
       "high": 502.31,
       "low": 491.26,
       "close": 498.09,
-      "adjClose": 454.95,
+      "adjClose": 454.96,
       "volume": 3161600
     },
     {
@@ -992,7 +992,7 @@
       "high": 496.46,
       "low": 487.61,
       "close": 489.43,
-      "adjClose": 447.04,
+      "adjClose": 447.05,
       "volume": 3148800
     },
     {
@@ -1604,7 +1604,7 @@
       "high": 522.82,
       "low": 517.08,
       "close": 521.02,
-      "adjClose": 479.09,
+      "adjClose": 479.1,
       "volume": 3981700
     },
     {
@@ -3044,7 +3044,7 @@
       "high": 494.35,
       "low": 488.32,
       "close": 492.62,
-      "adjClose": 456,
+      "adjClose": 455.99,
       "volume": 1738500
     },
     {
@@ -3188,7 +3188,7 @@
       "high": 487.4,
       "low": 477.11,
       "close": 487.24,
-      "adjClose": 451.01,
+      "adjClose": 451.02,
       "volume": 4944100
     },
     {
@@ -5366,7 +5366,7 @@
       "high": 528.16,
       "low": 519.51,
       "close": 521.27,
-      "adjClose": 489.97,
+      "adjClose": 489.96,
       "volume": 3655800
     },
     {
@@ -6905,7 +6905,7 @@
       "high": 531.48,
       "low": 519.32,
       "close": 529.77,
-      "adjClose": 503.77,
+      "adjClose": 503.76,
       "volume": 4580800
     },
     {
@@ -7499,7 +7499,7 @@
       "high": 421.75,
       "low": 409.1,
       "close": 409.23,
-      "adjClose": 390.8,
+      "adjClose": 390.81,
       "volume": 9909100
     },
     {
@@ -11281,6 +11281,15 @@
       "close": 349.5,
       "adjClose": 349.5,
       "volume": 3220800
+    },
+    {
+      "date": "2026-12-31",
+      "open": 348.5,
+      "high": 351,
+      "low": 348.05,
+      "close": 350.1,
+      "adjClose": 350.1,
+      "volume": 3552300
     }
   ]
 }
